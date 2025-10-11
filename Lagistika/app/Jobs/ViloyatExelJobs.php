@@ -18,7 +18,7 @@ class ViloyatExelJobs implements ShouldQueue
     }   
 
     /**
-     * Execute the job.
+     * Execute the  job.
      */
     public function handle(): void
     {

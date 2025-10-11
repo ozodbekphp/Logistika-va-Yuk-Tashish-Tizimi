@@ -26,7 +26,6 @@ class GenerateViloyatExcel implements ShouldQueue
 
     public function handle(): void
     {
-        // ✅ To'g'rilandi: 'viloyats.viloyat' ustuni ishlatilmoqda
         $users = DB::table('viloyats')
             ->join('users', 'viloyats.user_id', '=', 'users.id')
             ->where('viloyats.viloyat', $this->viloyat)
@@ -39,7 +38,6 @@ class GenerateViloyatExcel implements ShouldQueue
         ];
 
         foreach ($users as $user) {
-            // ✅ To'g'rilandi: $user->first_name ishlatilmoqda (name emas)
             $data[] = [$user->id, $user->first_name, $user->phone];
         }
 
@@ -55,6 +53,6 @@ class GenerateViloyatExcel implements ShouldQueue
         // Excel generatsiya qilish
         SimpleXLSXGen::fromArray($data)->saveAs($filePath);
 
-        Log::info("✅ {$this->viloyat} viloyati uchun Excel yaratildi: {$filePath}");
+        Log::info("{$this->viloyat} viloyati uchun Excel yaratildi: {$filePath}");
     }
 }

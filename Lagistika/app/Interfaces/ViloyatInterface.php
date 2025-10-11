@@ -5,5 +5,5 @@ namespace App\Interface;
 
 interface ViloyatInterface
 {
-       public function  getUsersByViloyat(string $viloyat);
+       public function  process();
 }
