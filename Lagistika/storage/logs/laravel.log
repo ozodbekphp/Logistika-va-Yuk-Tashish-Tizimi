@@ -1,147 +1,84 @@
-[2025-10-10 05:35:36] local.INFO: Andijon viloyati uchun Excel yaratildi: /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Andijon_users.xlsx  
-[2025-10-10 05:35:36] local.INFO: Farg'ona viloyati uchun Excel yaratildi: /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Fargona_users.xlsx  
-[2025-10-10 05:35:36] local.INFO: Namangan viloyati uchun Excel yaratildi: /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Namangan_users.xlsx  
-[2025-10-10 05:35:36] local.ERROR: Class "App\Services\ExcelMergeService" not found {"exception":"[object] (Error(code: 0): Class \"App\\Services\\ExcelMergeService\" not found at laravel-serializable-closure://function ($batch) {
-            \\App\\Services\\ExcelMergeService::mergeReports([
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Andijon_users.xlsx'),
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Fargona_users.xlsx'),
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Namangan_users.xlsx'),
-            ], storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Viloyatlar.xlsx'));
-        }:3)
+[2025-10-11 12:39:13] local.ERROR: fopen(/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/publicreports/admin_report_2025_10_11_123904.xlsx): Failed to open stream: No such file or directory {"exception":"[object] (ErrorException(code: 0): fopen(/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/publicreports/admin_report_2025_10_11_123904.xlsx): Failed to open stream: No such file or directory at /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/shuchkin/simplexlsxgen/src/SimpleXLSXGen.php:309)
 [stacktrace]
-#0 [internal function]: App\\Http\\Controllers\\ViloyatController::{closure:laravel-serializable-closure://function ($batch) {
-            \\App\\Services\\ExcelMergeService::mergeReports([
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Andijon_users.xlsx'),
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Fargona_users.xlsx'),
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Namangan_users.xlsx'),
-            ], storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Viloyatlar.xlsx'));
-        }:2}()
-#1 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/serializable-closure/src/Serializers/Signed.php(43): call_user_func_array()
-#2 [internal function]: Laravel\\SerializableClosure\\Serializers\\Signed->__invoke()
-#3 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/serializable-closure/src/SerializableClosure.php(39): call_user_func_array()
-#4 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Batch.php(456): Laravel\\SerializableClosure\\SerializableClosure->__invoke()
-#5 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Batch.php(260): Illuminate\\Bus\\Batch->invokeHandlerCallback()
-#6 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(274): Illuminate\\Bus\\Batch->{closure:Illuminate\\Bus\\Batch::recordSuccessfulJob():259}()
-#7 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Batch.php(259): Illuminate\\Support\\Collection->each()
-#8 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/CallQueuedHandler.php(194): Illuminate\\Bus\\Batch->recordSuccessfulJob()
-#9 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/CallQueuedHandler.php(76): Illuminate\\Queue\\CallQueuedHandler->ensureSuccessfulBatchJobIsRecorded()
-#10 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Jobs/Job.php(102): Illuminate\\Queue\\CallQueuedHandler->call()
-#11 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(441): Illuminate\\Queue\\Jobs\\Job->fire()
-#12 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(391): Illuminate\\Queue\\Worker->process()
-#13 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(177): Illuminate\\Queue\\Worker->runJob()
-#14 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Console/WorkCommand.php(148): Illuminate\\Queue\\Worker->daemon()
-#15 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Console/WorkCommand.php(131): Illuminate\\Queue\\Console\\WorkCommand->runWorker()
-#16 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate\\Queue\\Console\\WorkCommand->handle()
-#17 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate\\Container\\BoundMethod::{closure:Illuminate\\Container\\BoundMethod::call():35}()
-#18 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate\\Container\\Util::unwrapIfClosure()
-#19 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod()
-#20 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Container.php(754): Illuminate\\Container\\BoundMethod::call()
-#21 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Console/Command.php(211): Illuminate\\Container\\Container->call()
-#22 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Command/Command.php(279): Illuminate\\Console\\Command->execute()
-#23 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony\\Component\\Console\\Command\\Command->run()
-#24 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(1094): Illuminate\\Console\\Command->run()
-#25 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(342): Symfony\\Component\\Console\\Application->doRunCommand()
-#26 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(193): Symfony\\Component\\Console\\Application->doRun()
-#27 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(197): Symfony\\Component\\Console\\Application->run()
-#28 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1234): Illuminate\\Foundation\\Console\\Kernel->handle()
-#29 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/artisan(16): Illuminate\\Foundation\\Application->handleCommand()
-#30 {main}
+#0 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\\Foundation\\Bootstrap\\HandleExceptions->{closure:Illuminate\\Foundation\\Bootstrap\\HandleExceptions::forwardsTo():255}()
+#2 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/shuchkin/simplexlsxgen/src/SimpleXLSXGen.php(309): fopen()
+#3 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/app/Jobs/GenerateAdminReportJob.php(48): Shuchkin\\SimpleXLSXGen->saveAs()
+#4 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): App\\Jobs\\GenerateAdminReportJob->handle()
+#5 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate\\Container\\BoundMethod::{closure:Illuminate\\Container\\BoundMethod::call():35}()
+#6 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate\\Container\\Util::unwrapIfClosure()
+#7 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#8 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Container.php(754): Illuminate\\Container\\BoundMethod::call()
+#9 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Dispatcher.php(132): Illuminate\\Container\\Container->call()
+#10 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(169): Illuminate\\Bus\\Dispatcher->{closure:Illuminate\\Bus\\Dispatcher::dispatchNow():129}()
+#11 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(126): Illuminate\\Pipeline\\Pipeline->{closure:Illuminate\\Pipeline\\Pipeline::prepareDestination():167}()
+#12 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Dispatcher.php(136): Illuminate\\Pipeline\\Pipeline->then()
+#13 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/CallQueuedHandler.php(125): Illuminate\\Bus\\Dispatcher->dispatchNow()
+#14 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(169): Illuminate\\Queue\\CallQueuedHandler->{closure:Illuminate\\Queue\\CallQueuedHandler::dispatchThroughMiddleware():120}()
+#15 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(126): Illuminate\\Pipeline\\Pipeline->{closure:Illuminate\\Pipeline\\Pipeline::prepareDestination():167}()
+#16 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/CallQueuedHandler.php(120): Illuminate\\Pipeline\\Pipeline->then()
+#17 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/CallQueuedHandler.php(68): Illuminate\\Queue\\CallQueuedHandler->dispatchThroughMiddleware()
+#18 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Jobs/Job.php(102): Illuminate\\Queue\\CallQueuedHandler->call()
+#19 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(441): Illuminate\\Queue\\Jobs\\Job->fire()
+#20 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(391): Illuminate\\Queue\\Worker->process()
+#21 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(177): Illuminate\\Queue\\Worker->runJob()
+#22 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Console/WorkCommand.php(148): Illuminate\\Queue\\Worker->daemon()
+#23 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Console/WorkCommand.php(131): Illuminate\\Queue\\Console\\WorkCommand->runWorker()
+#24 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate\\Queue\\Console\\WorkCommand->handle()
+#25 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate\\Container\\BoundMethod::{closure:Illuminate\\Container\\BoundMethod::call():35}()
+#26 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate\\Container\\Util::unwrapIfClosure()
+#27 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#28 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Container.php(754): Illuminate\\Container\\BoundMethod::call()
+#29 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Console/Command.php(211): Illuminate\\Container\\Container->call()
+#30 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Command/Command.php(279): Illuminate\\Console\\Command->execute()
+#31 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony\\Component\\Console\\Command\\Command->run()
+#32 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(1094): Illuminate\\Console\\Command->run()
+#33 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(342): Symfony\\Component\\Console\\Application->doRunCommand()
+#34 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(193): Symfony\\Component\\Console\\Application->doRun()
+#35 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(197): Symfony\\Component\\Console\\Application->run()
+#36 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1234): Illuminate\\Foundation\\Console\\Kernel->handle()
+#37 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/artisan(16): Illuminate\\Foundation\\Application->handleCommand()
+#38 {main}
 "} 
-[2025-10-10 05:37:03] local.INFO: Andijon viloyati uchun Excel yaratildi: /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Andijon_users.xlsx  
-[2025-10-10 05:37:03] local.INFO: Farg'ona viloyati uchun Excel yaratildi: /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Fargona_users.xlsx  
-[2025-10-10 05:37:03] local.INFO: Namangan viloyati uchun Excel yaratildi: /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Namangan_users.xlsx  
-[2025-10-10 05:37:03] local.ERROR: Class "App\Services\ExcelMergeService" not found {"exception":"[object] (Error(code: 0): Class \"App\\Services\\ExcelMergeService\" not found at laravel-serializable-closure://function ($batch) {
-            \\App\\Services\\ExcelMergeService::mergeReports([
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Andijon_users.xlsx'),
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Fargona_users.xlsx'),
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Namangan_users.xlsx'),
-            ], storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Viloyatlar.xlsx'));
-        }:3)
+[2025-10-11 12:42:46] local.ERROR: fopen(/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/publicreports/admin_report_2025_10_11_124244.xlsx): Failed to open stream: No such file or directory {"exception":"[object] (ErrorException(code: 0): fopen(/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/publicreports/admin_report_2025_10_11_124244.xlsx): Failed to open stream: No such file or directory at /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/shuchkin/simplexlsxgen/src/SimpleXLSXGen.php:309)
 [stacktrace]
-#0 [internal function]: App\\Http\\Controllers\\ViloyatController::{closure:laravel-serializable-closure://function ($batch) {
-            \\App\\Services\\ExcelMergeService::mergeReports([
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Andijon_users.xlsx'),
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Fargona_users.xlsx'),
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Namangan_users.xlsx'),
-            ], storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Viloyatlar.xlsx'));
-        }:2}()
-#1 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/serializable-closure/src/Serializers/Signed.php(43): call_user_func_array()
-#2 [internal function]: Laravel\\SerializableClosure\\Serializers\\Signed->__invoke()
-#3 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/serializable-closure/src/SerializableClosure.php(39): call_user_func_array()
-#4 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Batch.php(456): Laravel\\SerializableClosure\\SerializableClosure->__invoke()
-#5 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Batch.php(260): Illuminate\\Bus\\Batch->invokeHandlerCallback()
-#6 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(274): Illuminate\\Bus\\Batch->{closure:Illuminate\\Bus\\Batch::recordSuccessfulJob():259}()
-#7 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Batch.php(259): Illuminate\\Support\\Collection->each()
-#8 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/CallQueuedHandler.php(194): Illuminate\\Bus\\Batch->recordSuccessfulJob()
-#9 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/CallQueuedHandler.php(76): Illuminate\\Queue\\CallQueuedHandler->ensureSuccessfulBatchJobIsRecorded()
-#10 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Jobs/Job.php(102): Illuminate\\Queue\\CallQueuedHandler->call()
-#11 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(441): Illuminate\\Queue\\Jobs\\Job->fire()
-#12 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(391): Illuminate\\Queue\\Worker->process()
-#13 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(177): Illuminate\\Queue\\Worker->runJob()
-#14 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Console/WorkCommand.php(148): Illuminate\\Queue\\Worker->daemon()
-#15 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Console/WorkCommand.php(131): Illuminate\\Queue\\Console\\WorkCommand->runWorker()
-#16 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate\\Queue\\Console\\WorkCommand->handle()
-#17 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate\\Container\\BoundMethod::{closure:Illuminate\\Container\\BoundMethod::call():35}()
-#18 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate\\Container\\Util::unwrapIfClosure()
-#19 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod()
-#20 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Container.php(754): Illuminate\\Container\\BoundMethod::call()
-#21 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Console/Command.php(211): Illuminate\\Container\\Container->call()
-#22 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Command/Command.php(279): Illuminate\\Console\\Command->execute()
-#23 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony\\Component\\Console\\Command\\Command->run()
-#24 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(1094): Illuminate\\Console\\Command->run()
-#25 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(342): Symfony\\Component\\Console\\Application->doRunCommand()
-#26 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(193): Symfony\\Component\\Console\\Application->doRun()
-#27 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(197): Symfony\\Component\\Console\\Application->run()
-#28 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1234): Illuminate\\Foundation\\Console\\Kernel->handle()
-#29 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/artisan(16): Illuminate\\Foundation\\Application->handleCommand()
-#30 {main}
-"} 
-[2025-10-10 05:37:06] local.INFO: Andijon viloyati uchun Excel yaratildi: /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Andijon_users.xlsx  
-[2025-10-10 05:37:06] local.INFO: Farg'ona viloyati uchun Excel yaratildi: /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Fargona_users.xlsx  
-[2025-10-10 05:37:06] local.INFO: Namangan viloyati uchun Excel yaratildi: /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Namangan_users.xlsx  
-[2025-10-10 05:37:06] local.ERROR: Class "App\Services\ExcelMergeService" not found {"exception":"[object] (Error(code: 0): Class \"App\\Services\\ExcelMergeService\" not found at laravel-serializable-closure://function ($batch) {
-            \\App\\Services\\ExcelMergeService::mergeReports([
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Andijon_users.xlsx'),
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Fargona_users.xlsx'),
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Namangan_users.xlsx'),
-            ], storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Viloyatlar.xlsx'));
-        }:3)
-[stacktrace]
-#0 [internal function]: App\\Http\\Controllers\\ViloyatController::{closure:laravel-serializable-closure://function ($batch) {
-            \\App\\Services\\ExcelMergeService::mergeReports([
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Andijon_users.xlsx'),
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Fargona_users.xlsx'),
-                storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Namangan_users.xlsx'),
-            ], storage_path('/home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/storage/app/reports/Viloyatlar.xlsx'));
-        }:2}()
-#1 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/serializable-closure/src/Serializers/Signed.php(43): call_user_func_array()
-#2 [internal function]: Laravel\\SerializableClosure\\Serializers\\Signed->__invoke()
-#3 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/serializable-closure/src/SerializableClosure.php(39): call_user_func_array()
-#4 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Batch.php(456): Laravel\\SerializableClosure\\SerializableClosure->__invoke()
-#5 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Batch.php(260): Illuminate\\Bus\\Batch->invokeHandlerCallback()
-#6 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(274): Illuminate\\Bus\\Batch->{closure:Illuminate\\Bus\\Batch::recordSuccessfulJob():259}()
-#7 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Batch.php(259): Illuminate\\Support\\Collection->each()
-#8 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/CallQueuedHandler.php(194): Illuminate\\Bus\\Batch->recordSuccessfulJob()
-#9 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/CallQueuedHandler.php(76): Illuminate\\Queue\\CallQueuedHandler->ensureSuccessfulBatchJobIsRecorded()
-#10 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Jobs/Job.php(102): Illuminate\\Queue\\CallQueuedHandler->call()
-#11 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(441): Illuminate\\Queue\\Jobs\\Job->fire()
-#12 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(391): Illuminate\\Queue\\Worker->process()
-#13 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(177): Illuminate\\Queue\\Worker->runJob()
-#14 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Console/WorkCommand.php(148): Illuminate\\Queue\\Worker->daemon()
-#15 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Console/WorkCommand.php(131): Illuminate\\Queue\\Console\\WorkCommand->runWorker()
-#16 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate\\Queue\\Console\\WorkCommand->handle()
-#17 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate\\Container\\BoundMethod::{closure:Illuminate\\Container\\BoundMethod::call():35}()
-#18 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate\\Container\\Util::unwrapIfClosure()
-#19 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod()
-#20 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Container.php(754): Illuminate\\Container\\BoundMethod::call()
-#21 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Console/Command.php(211): Illuminate\\Container\\Container->call()
-#22 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Command/Command.php(279): Illuminate\\Console\\Command->execute()
-#23 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony\\Component\\Console\\Command\\Command->run()
-#24 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(1094): Illuminate\\Console\\Command->run()
-#25 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(342): Symfony\\Component\\Console\\Application->doRunCommand()
-#26 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(193): Symfony\\Component\\Console\\Application->doRun()
-#27 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(197): Symfony\\Component\\Console\\Application->run()
-#28 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1234): Illuminate\\Foundation\\Console\\Kernel->handle()
-#29 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/artisan(16): Illuminate\\Foundation\\Application->handleCommand()
-#30 {main}
+#0 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(256): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\\Foundation\\Bootstrap\\HandleExceptions->{closure:Illuminate\\Foundation\\Bootstrap\\HandleExceptions::forwardsTo():255}()
+#2 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/shuchkin/simplexlsxgen/src/SimpleXLSXGen.php(309): fopen()
+#3 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/app/Jobs/GenerateAdminReportJob.php(48): Shuchkin\\SimpleXLSXGen->saveAs()
+#4 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): App\\Jobs\\GenerateAdminReportJob->handle()
+#5 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate\\Container\\BoundMethod::{closure:Illuminate\\Container\\BoundMethod::call():35}()
+#6 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate\\Container\\Util::unwrapIfClosure()
+#7 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#8 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Container.php(754): Illuminate\\Container\\BoundMethod::call()
+#9 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Dispatcher.php(132): Illuminate\\Container\\Container->call()
+#10 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(169): Illuminate\\Bus\\Dispatcher->{closure:Illuminate\\Bus\\Dispatcher::dispatchNow():129}()
+#11 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(126): Illuminate\\Pipeline\\Pipeline->{closure:Illuminate\\Pipeline\\Pipeline::prepareDestination():167}()
+#12 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Bus/Dispatcher.php(136): Illuminate\\Pipeline\\Pipeline->then()
+#13 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/CallQueuedHandler.php(125): Illuminate\\Bus\\Dispatcher->dispatchNow()
+#14 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(169): Illuminate\\Queue\\CallQueuedHandler->{closure:Illuminate\\Queue\\CallQueuedHandler::dispatchThroughMiddleware():120}()
+#15 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(126): Illuminate\\Pipeline\\Pipeline->{closure:Illuminate\\Pipeline\\Pipeline::prepareDestination():167}()
+#16 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/CallQueuedHandler.php(120): Illuminate\\Pipeline\\Pipeline->then()
+#17 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/CallQueuedHandler.php(68): Illuminate\\Queue\\CallQueuedHandler->dispatchThroughMiddleware()
+#18 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Jobs/Job.php(102): Illuminate\\Queue\\CallQueuedHandler->call()
+#19 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(441): Illuminate\\Queue\\Jobs\\Job->fire()
+#20 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(391): Illuminate\\Queue\\Worker->process()
+#21 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Worker.php(177): Illuminate\\Queue\\Worker->runJob()
+#22 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Console/WorkCommand.php(148): Illuminate\\Queue\\Worker->daemon()
+#23 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Queue/Console/WorkCommand.php(131): Illuminate\\Queue\\Console\\WorkCommand->runWorker()
+#24 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Illuminate\\Queue\\Console\\WorkCommand->handle()
+#25 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Util.php(43): Illuminate\\Container\\BoundMethod::{closure:Illuminate\\Container\\BoundMethod::call():35}()
+#26 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(96): Illuminate\\Container\\Util::unwrapIfClosure()
+#27 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod()
+#28 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Container/Container.php(754): Illuminate\\Container\\BoundMethod::call()
+#29 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Console/Command.php(211): Illuminate\\Container\\Container->call()
+#30 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Command/Command.php(279): Illuminate\\Console\\Command->execute()
+#31 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Console/Command.php(180): Symfony\\Component\\Console\\Command\\Command->run()
+#32 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(1094): Illuminate\\Console\\Command->run()
+#33 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(342): Symfony\\Component\\Console\\Application->doRunCommand()
+#34 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/symfony/console/Application.php(193): Symfony\\Component\\Console\\Application->doRun()
+#35 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(197): Symfony\\Component\\Console\\Application->run()
+#36 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1234): Illuminate\\Foundation\\Console\\Kernel->handle()
+#37 /home/ozodbek/Desktop/Logistika-va-Yuk-Tashish-Tizimi/Lagistika/artisan(16): Illuminate\\Foundation\\Application->handleCommand()
+#38 {main}
 "} 

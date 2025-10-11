@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AdminReportController;
 use App\Http\Controllers\ViloyatController;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\Mail;
@@ -16,4 +17,7 @@ Route::fallback(function () {
 });
 
 // Route::get('/hisobot' , [ViloyatController::class , 'exel_hisobot']);
-Route::get('/viloyatlar/report', [ViloyatController::class, 'generateAll']);
+// Route::get('/viloyatlar/report', [ViloyatController::class, 'generateAll']);
+
+
+Route::get('excel_hisobot' , [AdminReportController::class , 'index']);

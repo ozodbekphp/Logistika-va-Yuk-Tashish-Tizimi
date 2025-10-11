@@ -12,7 +12,7 @@ use Illuminate\Support\Facades\Route;
 
 
 # Hisobotni yuklab olish bazadan  xlsx ga yuklash 
-Route::get('hisobot' , [ViloyatController::class , 'exel_hisobot']);
+// Route::get('hisobot' , [ViloyatController::class , 'exel_hisobot']);
 
 
 
