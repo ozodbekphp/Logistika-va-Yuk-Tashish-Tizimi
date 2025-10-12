@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Http\Requests\AuthRequest;
 use App\Interfaces\LoginInterface;
 use App\Jobs\SendWelcomeEmail;
 use App\Models\User;
@@ -15,7 +16,7 @@ class AuthController extends Controller
         private LoginInterface $loginRepository
     ){}
     
-    public function register(Request $request)
+    public function register(AuthRequest $request)
     {
       return $this->loginRepository->register(($request));
     }

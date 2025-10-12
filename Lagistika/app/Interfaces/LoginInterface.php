@@ -2,6 +2,7 @@
 
 namespace App\Interfaces;
 
+use App\Http\Requests\AuthRequest;
 use Illuminate\Http\Request;
 
 interface LoginInterface
@@ -9,6 +10,6 @@ interface LoginInterface
 
     public function login(Request $request);
     
-    public function register(Request $request);
+    public function register(AuthRequest $request);
     
 }
