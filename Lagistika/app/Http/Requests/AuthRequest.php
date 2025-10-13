@@ -35,7 +35,7 @@ class AuthRequest extends FormRequest
             'first_name.required' => "Ism to‘ldirish shart",
             'email.required' => 'Email kiritish majburiy',
             'password.required' => 'Parol kiritish majburiy',
-            'phone.required' => 'Telefon raqamini kiritish majburiy',
+            'phone                                                                                                                          .required' => 'Telefon raqamini kiritish majburiy',
         ];
     }
 }
