@@ -18,12 +18,7 @@ implements AdminReportInterface
 {
     public function index()
     {
-        Log::info("Hisobot funksiya ishga tushdi");
-        
-
         $job = new GenerateAdminReportJob();
-
-        Log::info("Jobs ishga tushdi");
 
         Bus::dispatch($job);
 
